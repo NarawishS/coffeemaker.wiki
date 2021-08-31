@@ -21,3 +21,4 @@
 |TC19|testMakeCoffeeZeroMoney|test make coffee with no money|yes|
 |TC20|testMakeCoffeeIndexNoRecipe|test make coffee at no recipe index|yes|
 |TC21|testMakeCoffeeIndexOutOfBound|test make coffee at out of bound index|no|
+|TC22|testMakeCoffeeInsufficientInventory|test make coffee with insufficient inventory|yes|
